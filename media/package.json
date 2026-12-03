@@ -17,7 +17,7 @@
     "check:selfhost": "node scripts/selfhost.js --check"
   },
   "dependencies": {
-    "mediasoup": "3.27.1",
+    "mediasoup": "3.33.0",
     "ws": "8.22.0",
     "@honeybbq/teamspeak-client": "0.2.2",
     "ssh2": "1.17.0"
